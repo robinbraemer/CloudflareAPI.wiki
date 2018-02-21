@@ -211,11 +211,11 @@ public class OrganizationsService {
 ```
 
 ### Extending `Service` class
-The abstract `Service` class contains some handy functionalities like
-methods which can check if a request was successful or
-even can build an "object-by-id-map" out of the "result" entry which contains a list of objects.
+You can extend the abstract `Service` class to group your class as a service.
+It also contains the basics which should contain a service.
 
 As an example for extending the `Service` class and provide an asynchronous runnable method to get something.
+Also we have some use of the `ClouflareUtils` class.
 ```java
 public class OrganizationsService extends Service implements MAYBE_YOUR_INTERFACE {
     
@@ -228,7 +228,7 @@ public class OrganizationsService extends Service implements MAYBE_YOUR_INTERFAC
         CompletableFuture<XXXXX> future = new CompletableFuture<>();
         cloudflareAccess.getThreadPool().submit( ( ) -> {
             HttpResponse<CloudflareResponse> http = new CloudflareRequest( Category.XXXXX, cloudflareAccess ).send();
-            if ( isValidHttpResponse( http, future ) )
+            if ( ClouflareUtils.isValidHttpResponse( http, future ) )
                 future.complete( gson.fromJson( http.getBody().getAsXXXXX(), XXXXX.class ) );
         } );
         return future;

@@ -7,7 +7,7 @@ Here, you can find pleasant and readable explanations of the most powerful featu
 # Contents
 - Creating cloudflare requests (I'm working on finishing writing it...)
 - [[Changing Thread-Pooling|ChangingThreadPoolingExplained]]
-- (more is coming very very soon)
+- (I'll write more when I find time)
 
 
 # Getting Started

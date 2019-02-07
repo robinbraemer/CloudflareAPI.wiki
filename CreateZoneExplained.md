@@ -1,3 +1,5 @@
+# Create a Zone
+
 There are multiple ways of creating a new Cloudflare request in this API/Library.
 In this example you create a new blocking CloudflareRequest pointing to the "create zone" endpoint and passing your CloudflareAccess instance.
 * As of the api documentation (https://api.cloudflare.com/#zone-create-zone) you need to pass the zone name (in this example robinbraemer.com).

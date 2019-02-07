@@ -3,7 +3,7 @@
 There are multiple ways of creating a new Cloudflare request in this API/Library.
 In this example you create a new blocking CloudflareRequest pointing to the "create zone" endpoint and passing your CloudflareAccess instance.
 * As of the api documentation (https://api.cloudflare.com/#zone-create-zone) you need to pass the zone name (in this example robinbraemer.com).
-* Then as a response we get a Zone object returned which can automatically be serialized as Zone.class provided by the Library.
+* Then as a response we get a Zone object returned which can automatically be serialized as Zone.class provided by the library.
 * Here we make use of the CloudflareCallback interface to handle success or any failure during the request.
 
 ```java

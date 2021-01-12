@@ -1,5 +1,0 @@
-  * Old tutorial [v1.2.3](https://github.com/RoboFlax/CloudflareAPI/tree/1.2.3)
-    * [Getting Started](https://github.com/RoboFlax/Cloudflare/wiki/Home-v1.2.3#getting-started)
-    * [Using Services](https://github.com/RoboFlax/Cloudflare/wiki/Home-v1.2.3#using-services)
-    * [Building custom Cloudflare requests](https://github.com/RoboFlax/Cloudflare/wiki/Home-v1.2.3#building-custom-cloudflare-requests)
-    * [Creating custom Services](https://github.com/RoboFlax/Cloudflare/wiki/Home-v1.2.3#creating-custom-services)

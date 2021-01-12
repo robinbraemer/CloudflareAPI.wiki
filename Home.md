@@ -8,7 +8,7 @@ Here, you can find pleasant and readable explanations of the most powerful featu
 - Creating cloudflare requests (I'm working on finishing writing it...)
 - [[Changing Thread-Pooling|ChangingThreadPoolingExplained]]
 - [[Create a Zone|CreateZoneExplained]]
-- (I'll write more when I find time)
+- There is a lot more to see (I find the time to write a full wiki), please read through the well documented code-base for your best understanding.
 
 
 # Getting Started
